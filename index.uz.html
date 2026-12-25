@@ -44,7 +44,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <meta property="og:title" content="Karpatining metodologiyasi — Koreys ma’lumotlarida sinab ko‘rish">
 <meta property="og:description" content="Karpatiyning 7 ta bepul omborini CPU'da ishga tushirib, 200 000 ta Naver kino sharhi bilan koreys tilida nima oʻzgarishini tekshirgan stajyorlar taqdimoti.">
 <meta property="og:image" content="https://adminmrobo.github.io/karpathy_method_korean/img/og.webp">
-<meta property="og:url" content="https://adminmrobo.github.io/karpathy_method_korean/">
+<meta property="og:url" content="https://adminmrobo.github.io/karpathy_method_korean/index.uz.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
@@ -242,6 +242,7 @@ footer{margin:88px 0 0;padding:28px 0 40px;border-top:1px solid var(--rule);colo
 <meta name="citation_author" content="Ahn Sangsun">
 <meta name="dcterms.isPartOf" content="Karpatining metodologiyasi">
 <!-- /lab-kg:head -->
+
 
 
 <link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans",system-ui,sans-serif}</style>
@@ -467,7 +468,7 @@ footer{margin:88px 0 0;padding:28px 0 40px;border-top:1px solid var(--rule);colo
 <p style="margin:6px 0">Bir AI chatbotdan soʻraganimda u <b>«Koreyscha har doim inglizchadan 2–3 barobar koʻp token oladi»</b> deb javob berdi. Shunga ishonsa boʻladimi?</p>
 <div class="opts"><button class="bt" data-ai="0">1. Ishonaman — AI shunday dedi-ku</button><button class="bt" data-ai="1">2. Tekshiraman — avval qaysi tokenizator asosida ekanini soʻrayman</button></div>
 <div class="fb" id="aiFb" aria-live="polite"></div></div>
-<div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="report" alt="" aria-hidden="true"><div><b class="name">Yordamchi (Haru)</b><p>사전 1,024개로는 "강"이라는 글자 하나도 토큰이 되지 못하고 바이트 조각으로 쪼개졌어요. 글자 종류(2,140종)가 사전 크기보다 많기 때문이에요.</p></div></div>
+<div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="report" alt="" aria-hidden="true"><div><b class="name">Yordamchi (Haru)</b><p>1 024 ta lug'at bilan "강" degan bitta harf ham token bo'la olmadi va bayt bo'laklariga bo'linib ketdi. Sababi: harf turlari (2 140 ta) lug'at hajmidan ko'p.</p></div></div>
 <div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="report" alt="" aria-hidden="true"><div><b class="name">Yordamchi (Haru)</b><p>Xuddi shu maʼnodagi ingliz gapi ingliz tilida oʻrgatilgan tokenizatorda 23 token boʻldi. Koreyscha gap koreyscha oʻrgatilgan tokenizatorda 11 token, ingliz tilida oʻrgatilganda esa 53 token boʻldi.</p></div></div>
 <div class="say" data-who="fly"><img class="who" data-who="fly" data-mood="arms" alt="" aria-hidden="true"><div><b class="name">Meva pashshasi tadqiqotchisi</b><p>한국어는 사전을 크게 잡아야 해. 슬라이더를 끝까지 밀어 봐. "강력", "추천합니다"가 한 덩어리가 되잖아.</p></div></div>
 <div class="say" data-who="robo"><img class="who" data-who="robo" data-mood="calc" alt="" aria-hidden="true"><div><b class="name">AbaBot</b><p>Demak, narx qaysi tokenizator oʻrgatilgani bilan belgilanar ekan. Koreyscha xizmat boʻlsa, bu pul masalasi.</p></div></div>
@@ -515,13 +516,13 @@ Sir,--more to bothen thee are, it to one, enceed with</div>
 <p style="margin:10px 0">셰익스피어와 같은 설정(4층, 폭 128, 2,000걸음)에 한국어 리뷰 111만 자를 넣었습니다. 글자 종류가 2,140종이라 입출력 부분이 커져 손잡이는 106만 개가 됐습니다.</p>
 <p class="stampline">Markaz oʻlchovi · Naver kino sharhlari (NSMC, CC0) · CPU 2 yadro · 2026-11-19</p>
 <div class="kpis"><div class="kpi g"><b>3,44</b><span>tekshiruv yoʻqotishi → taxminan 31 ta nomzod / 2 140 harf turi</span></div><div class="kpi m"><b>1.87</b><span>Shekspir natijasi → taxminan 6.5 ta nomzod / 65 harf</span></div><div class="kpi a"><b>taxminan 7 daqiqa</b><span>2 000 qadam (boshqa sinovlar bilan CPU boʻlingani uchun choʻzildi)</span></div><div class="kpi r"><b>1.06 million</b><span>Parametrlar soni</span></div></div>
-<p style="margin:10px 0 0;font-size:14px;color:var(--muted)">Koreyscha bilan 2 000 qadam oʻrgangan model davom ettirgan matn (aynan koʻchirilgan)</p><div class="sample">원조하긴 외국영화..
-매씨의 막장면에 그런 어쩌라면 끝까지 힘이 1점 나서 다르겠어도 일본지...ㅠ
-평점ㅋㅋㅋㅋㅋㅋ
-눈물 쓰는 그런 제작가 했다ㅜ
-ㅋㅋㅋㅋㅋㅋㅋ 재미없는데</div>
+<p style="margin:10px 0 0;font-size:14px;color:var(--muted)">Koreyscha bilan 2 000 qadam oʻrgangan model davom ettirgan matn (aynan koʻchirilgan)</p><div class="sample">Asl ishlab chiqarilgan xorijiy film.. Mexxis Matt sahnasida...
+ Baribir yakunigacha kuch bilan 1 ball chiqib, boshqacha bo'lardi-yu, yapon...ㅠ
+Baho ㅋㅋㅋㅋㅋ
+Ko'z yoshi to'kadigan bunday ishlab chiqaruvchi qildi ㅜ
+ㅋㅋㅋㅋㅋ Zerikarli</div>
 <div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="report" alt="" aria-hidden="true"><div><b class="name">Yordamchi (Haru)</b><p>Tekshiruv yoʻqotishi 7,66 dan 3,44 gacha tushdi. 2 140 ta harf ichidan taxminan 31 tagacha qisqartirildi.</p></div></div>
-<div class="say" data-who="fly"><img class="who" data-who="fly" data-mood="type" alt="" aria-hidden="true"><div><b class="name">Meva pashshasi tadqiqotchisi</b><p>"평점ㅋㅋㅋㅋ", "재미없는데"는 진짜 리뷰 같네. 그런데 "매씨의 막장면"은 무슨 말이야.</p></div></div>
+<div class="say" data-who="fly"><img class="who" data-who="fly" data-mood="type" alt="" aria-hidden="true"><div><b class="name">Meva pashshasi tadqiqotchisi</b><p>"Baho ㅋㅋㅋㅋ" va "Zerikarli" haqiqiy sharhga o'xshaydi. Lekin "Mexxis Matt sahnasi" nima degani?</p></div></div>
 <div class="say" data-who="doc"><img class="who" data-who="doc" data-mood="judge" alt="" aria-hidden="true"><div><b class="name">Doktor</b><p>Bir xil katta modelda koreyscha qiyinroq. Shekspirda nomzodlar 10% ga toraytirildi, koreyscha 1.5% ga toraytirildi. Lekin bitta harfga sigʻadigan maʼno katta boʻlgani uchun gap kamroq tabiiy chiqadi.</p></div></div>
 <div class="bridge"><b class="t">Koreyscha tekshiruvdan olingan xulosa</b><br>3.44 va 1.87 yoʻqotishlarini «koreyscha ikki barobar yomon» deb oʻqish notoʻgʻri. Harf turlari va bitta harfning ogʻirligi boshqacha. Tillar boshqacha boʻlsa, bir xil raqamlar bilan tartiblab boʻlmaydi.</div>
 <div class="say" data-who="doc"><img class="who" data-who="doc" data-mood="board" alt="" aria-hidden="true"><div><b class="name">Doktor</b><p>Tekshiruv yoʻqotishi oʻrganish yoʻqotishi bilan birga tushsa, yod olmasdan oʻrganyapti degani. Tillar farq qilganda yoʻqotish raqamlarini toʻgʻridan-toʻgʻri solishtirmaymiz. Bu yerda oddiygina «nechta nomzodga toraytirildi» deb solishtirdik.</p></div></div>

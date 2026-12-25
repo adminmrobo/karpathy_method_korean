@@ -44,7 +44,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <meta property="og:title" content="卡帕西的方法——用韩语数据验证">
 <meta property="og:description" content="在 CPU 上运行卡帕西的 7 个免费学习仓库，并用 20 万条 Naver 电影评论验证韩语下会有哪些变化的实习生发表会。">
 <meta property="og:image" content="https://adminmrobo.github.io/karpathy_method_korean/img/og.webp">
-<meta property="og:url" content="https://adminmrobo.github.io/karpathy_method_korean/">
+<meta property="og:url" content="https://adminmrobo.github.io/karpathy_method_korean/index.zh.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
@@ -242,6 +242,7 @@ footer{margin:88px 0 0;padding:28px 0 40px;border-top:1px solid var(--rule);colo
 <meta name="citation_author" content="Ahn Sangsun">
 <meta name="dcterms.isPartOf" content="卡帕西的方法">
 <!-- /lab-kg:head -->
+
 
 
 <link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans SC",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}</style>
@@ -467,7 +468,7 @@ footer{margin:88px 0 0;padding:28px 0 40px;border-top:1px solid var(--rule);colo
 <p style="margin:6px 0">问了某个 AI 聊天机器人，它回答说 <b>"韩文的词元总是比英文多 2~3 倍"</b>。可以直接相信吗？</p>
 <div class="opts"><button class="bt" data-ai="0">1. 相信——AI 这么说了</button><button class="bt" data-ai="1">2. 确认——先问清楚是以哪种分词器为基准</button></div>
 <div class="fb" id="aiFb" aria-live="polite"></div></div>
-<div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="report" alt="" aria-hidden="true"><div><b class="name">助手（Haru）</b><p>사전 1,024개로는 "강"이라는 글자 하나도 토큰이 되지 못하고 바이트 조각으로 쪼개졌어요. 글자 종류(2,140종)가 사전 크기보다 많기 때문이에요.</p></div></div>
+<div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="report" alt="" aria-hidden="true"><div><b class="name">助手（Haru）</b><p>用 1,024 个词表时，"강"这个字连一个词元都无法形成，只能被切成字节碎片。这是因为字符种类（2,140 种）多于词表大小。</p></div></div>
 <div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="report" alt="" aria-hidden="true"><div><b class="name">助手（Haru）</b><p>同样意思的英文句子，用英语训练的分词器是 23 个词元。韩文句子用韩文训练的分词器是 11 个词元，用英语训练的分词器则是 53 个。</p></div></div>
 <div class="say" data-who="fly"><img class="who" data-who="fly" data-mood="arms" alt="" aria-hidden="true"><div><b class="name">果蝇研究员</b><p>한국어는 사전을 크게 잡아야 해. 슬라이더를 끝까지 밀어 봐. "강력", "추천합니다"가 한 덩어리가 되잖아.</p></div></div>
 <div class="say" data-who="robo"><img class="who" data-who="robo" data-mood="calc" alt="" aria-hidden="true"><div><b class="name">算盘宝</b><p>结果是谁训练的分词器决定了费用啊。如果是韩文服务，这就是钱的问题。</p></div></div>
@@ -515,11 +516,11 @@ Sir,--more to bothen thee are, it to one, enceed with</div>
 <p style="margin:10px 0">用与莎士比亚相同的设定（4层、宽度128、2,000步），放入111万字的韩语评论。字符种类有2,140种，输入输出部分变大，所以旋钮增加到了106万个。</p>
 <p class="stampline">研究室实测 · Naver 电影评论（NSMC，CC0）· CPU 2 核 · 2026-11-19</p>
 <div class="kpis"><div class="kpi g"><b>3.44</b><span>验证损失 → 候选约31个 / 字符2,140种</span></div><div class="kpi m"><b>1.87</b><span>莎士比亚结果 → 候选约 6.5 个 / 65 种</span></div><div class="kpi a"><b>约7分钟</b><span>2,000步（与其他测试分摊 CPU，所以时间变长）</span></div><div class="kpi r"><b>106 万个</b><span>参数数</span></div></div>
-<p style="margin:10px 0 0;font-size:14px;color:var(--muted)">用韩语训练2,000步的模型续写出的文字（原样照录）</p><div class="sample">원조하긴 외국영화..
-매씨의 막장면에 그런 어쩌라면 끝까지 힘이 1점 나서 다르겠어도 일본지...ㅠ
-평점ㅋㅋㅋㅋㅋㅋ
-눈물 쓰는 그런 제작가 했다ㅜ
-ㅋㅋㅋㅋㅋㅋㅋ 재미없는데</div>
+<p style="margin:10px 0 0;font-size:14px;color:var(--muted)">用韩语训练2,000步的模型续写出的文字（原样照录）</p><div class="sample">原作确实是外国电影……
+梅西的悲惨场面让人忍不住想“到底要怎样”，一分的评分差不多也可以理解吧……但日本那部……ㅠ
+评分哈哈哈哈哈哈
+那种很会催泪的制作我也看过ㅜ
+哈哈哈哈哈哈哈 一点都不好看</div>
 <div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="report" alt="" aria-hidden="true"><div><b class="name">助手（Haru）</b><p>验证损失从7.66降到了3.44，相当于从2,140种里缩小到约31个。</p></div></div>
 <div class="say" data-who="fly"><img class="who" data-who="fly" data-mood="type" alt="" aria-hidden="true"><div><b class="name">果蝇研究员</b><p>"评分哈哈哈哈"、"不好看啊" 真像真实的评论。不过 "梅西的虐心场面" 是什么意思？</p></div></div>
 <div class="say" data-who="doc"><img class="who" data-who="doc" data-mood="judge" alt="" aria-hidden="true"><div><b class="name">博士</b><p>同样大小的模型，韩文更难。莎士比亚把候选缩小到了总数的 10%，韩文缩小到了 1.5%，但一个字符承载的含义更大，所以句子不够自然。</p></div></div>
@@ -889,7 +890,7 @@ $('#duelRun').addEventListener('click',function(){
  Cast.set($('#dFly'),'fly','coffee');Cast.set($('#dRobo'),'robo','calc');
  $('#duelOut').innerHTML='<div class="score"><div class="kpi r"><b>'+f.sec+'秒 · 每词元 '+f.ratio+'字</b><span>minbpe · 词元 '+f.tokens.toLocaleString()+'个</span></div><div class="kpi g"><b>'+r.sec+'秒 · 每词元 '+r.ratio+'字</b><span>rustbpe · 词元 '+r.tokens.toLocaleString()+'个</span></div></div>'+
  '<div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="report" alt="" aria-hidden="true"><div><b class="name">助手（Haru）</b><p>用韩语评论学习时，minbpe 用时 '+f.sec+'秒，rustbpe 用时 '+r.sec+'秒，大约相差 '+speed.toLocaleString()+'倍。每个词元承载的字数，minbpe 为 '+f.ratio+'字，rustbpe 为 '+r.ratio+'字，minbpe 大约多压缩了 1.4%。</p></div></div>'+
- '<div class="verdict"><b style="color:var(--c-doc)">Verdict of Dr. — conditional</b><p style="margin:4px 0 0">Speed goes to the Abacus Bot, compression to the Fruit Fly. For reading and learning use minbpe; for running the factory use rustbpe. They are the teaching edition and the factory edition of the same method.</p></div>';
+ '<div class="verdict"><b style="color:var(--c-doc)">博士的判定 — 有条件成立</b><p style="margin:4px 0 0">速度看算盘宝，压缩看果蝇研究员。想读懂学习请用 minbpe，想跑工厂请用 rustbpe。两者是同一方法的教学版与工业版。</p></div>';
  Cast.fill();this.textContent='Look again';
 });
 
@@ -898,7 +899,7 @@ $('#xopen').addEventListener('click',function(){var p=$('#xpanel');p.hidden=fals
 
 /* ---- AI 판단 코너 ---- */
 $$('[data-ai]').forEach(function(btn){btn.addEventListener('click',function(){$$('[data-ai]').forEach(function(x){x.setAttribute('aria-pressed','false');});var ok=btn.getAttribute('data-ai')==='1';btn.setAttribute('aria-pressed',ok?'true':'false');
- $('#aiFb').innerHTML=(ok?'<b style="color:var(--gfp)">Good habit.</b> ':'<b style="color:var(--eye)">Shall we check once more?</b> ')+'By this page\'s measurement, against a tokenizer trained on English, 53 tokens vs 23 tokens (about 2.3×) looks like it holds. But with a tokenizer trained on Korean, the same meaning in one sentence came to 11 tokens, about half the English sentence. So "always" is wrong. Dr.\'s two questions to check: ① Which tokenizer is the comparison based on? ② Was the comparison made with sentences of the same meaning? (This is one example sentence, so I do not generalize.)';});});
+ $('#aiFb').innerHTML=(ok?'<b style="color:var(--gfp)">Good habit.</b> ':'<b style="color:var(--eye)">再确认一次好吗？</b> ')+'从本页的测量来看，若以英文训练的分词器为准，53 词元对 23 词元（约 2.3 倍），看起来像是对的。但用韩文训练的分词器时，同样意思的句子只有 11 词元，约为英文句子的一半。所以"总是"这个说法是错的。博士的两个确认问题：① 是哪一个分词器为准？② 是用同义句子比较的吗？（这只是一个句子的例子，不作推广。）';});});
 
 /* ---- 발표회 무대 ---- */
 var ST={t:0,on:true};
@@ -946,11 +947,11 @@ var TYPE={Concept:['概念','#82b8ff'],Method:['方法','#5ee39c'],BioAnalogue:[
   Theory:['Theory·model','#9ab0d0'],Assumption:['Assumption','#c9b8ff'],Identity:['Identity','#b8a27a'],Standard:['Standard·statute','#d9a066'],
   Account:['Account item','#b8a27a'],Indicator:['Official index','#7fd1a8'],Distribution:['Probability distribution','#9ab0d0'],Framework:['Analysis frame','#d98c6a'],
   Definition:['Definition','#a8c8f0'],Theorem:['Theorem','#f0a8c8'],Axiom:['Axiom','#e0c070'],Proof:['Proof','#c0a0e0'],Structure:['Mathematical object','#90d0c0'],Estimator:['Estimator','#b0d890']};
-var REL={prerequisiteOf:'Must know first',hasLimitation:'局限',addressedBy:'Solved',partOf:'Partial',bioAnalogueOf:'Biological counterpart',
-  contrastsWith:'Contrast',supports:'Support',assertedIn:'出处',evaluatedBy:'Judged by metric',evaluatedOn:'Judged by data',
+var REL={prerequisiteOf:'需先了解',hasLimitation:'局限',addressedBy:'Solved',partOf:'Partial',bioAnalogueOf:'Biological counterpart',
+  contrastsWith:'Contrast',supports:'Support',assertedIn:'出处',evaluatedBy:'用指标评估',evaluatedOn:'用数据评估',
   demonstratedBy:'Simulation',raises:'Raises a question',relatedTo:'Related',solves:'Open problem',analogyOf:'比喻',assesses:'Quiz check',
   broader:'Parent topic',explainedIn:'Where explained',inspiredBy:'Idea',assumes:'Assumption',derivedFrom:'Derived',governedBy:'Baseline',
-  supersededBy:'Replaced by revision',measuredBy:'Measured by index',appliesIn:'Jurisdiction',
+  supersededBy:'由修订取代',measuredBy:'用指标衡量',appliesIn:'Jurisdiction',
   implies:'Implication',specialCaseOf:'Special case',equivalentTo:'Equivalence',provedBy:'Proof',instanceOf:'Example',counterexampleTo:'Counterexample'};
 function tl(t){return (TYPE[t]||[t])[0];} function tc(t){return (TYPE[t]||[0,'#9d9bb8'])[1];}
 function pn(p){return p.replace(/^lab:/,'');}
@@ -1093,17 +1094,17 @@ function filterScope(KG,scope){
 }
 function readme(meta,g,refs){
   var un=refs.filter(function(r){var v=r.lab&&r.lab.verified; return !v||Object.keys(v).some(function(k){return !v[k];});});
-  return ['Ontology·bibliography bundle — '+meta.title,'Series: '+meta.series+' '+meta.number+' · Version '+meta.version+' · Created '+meta.date,'',
+  return ['本体·文献包 — '+meta.title,'Series: '+meta.series+' '+meta.number+' · Version '+meta.version+' · Created '+meta.date,'',
    'Scope: '+(g.scope||'all')+' · Nodes '+g.nodes.length+' · Edges '+g.edges.length+' · References '+refs.length,'',
-   '[Files]','manifest.json list · page_meta.json page bibliography · kg.json neutral graph (original) · kg.jsonld JSON-LD · kg.ttl Turtle',
-   'nodes.csv / edges.csv tables (UTF-8 BOM) · references.csl.json raw references · references.bib BibTeX · references.ris RIS',
-   'provenance.csv claim↔source mapping · mermaid.md for diagrams','',
-   '[Cite this page]',pageText(meta),'',
-   '[To verify]',(un.length?un.map(function(r){var v=r.lab.verified;return '- '+r.id+': '+Object.keys(v).filter(function(k){return !v[k];}).join(', ');}).join('\n'):'- All bibliographic entries confirmed'),
-   '- The original locations (page·figure number) of claims are still empty. Look at the source and fill loc in provenance.csv.',
-   '- Page author name, license, and public address are left blank. The user should fill them in.','',
-   '[Rule] IRI with lab: prefix is '+NS+' (provisional). Put external ontology IDs in skos:exactMatch/closeMatch only when confirmed.',
-   '[Caution] Skeleton areas (lab:topic/*, lab:area/*) are the author\'s draft, not an official classification.'].join('\n');
+   '[Files]','manifest.json 清单 · page_meta.json 页面文献信息 · kg.json 中立图（原始） · kg.jsonld JSON-LD · kg.ttl Turtle',
+   'nodes.csv / edges.csv 表格（UTF-8 BOM） · references.csl.json 参考文献原始 · references.bib BibTeX · references.ris RIS',
+   'provenance.csv 主张↔文献对应 · mermaid.md 用于绘图','',
+   '[引用本页]',pageText(meta),'',
+   '[To verify]',(un.length?un.map(function(r){var v=r.lab.verified;return '- '+r.id+': '+Object.keys(v).filter(function(k){return !v[k];}).join(', ');}).join('\n'):'- 文献书目条目均已确认'),
+   '- 主张（Claim）的原文位置（页码·图号）尚空缺。请对照原文，填写 provenance.csv 的 loc。',
+   '- 页面作者姓名、许可证、公开地址已留空，请使用者自行填写。','',
+   '[规则] lab: 前缀 IRI 为 '+NS+'（临时）。外部本体 ID 仅在确认后以 skos:exactMatch/closeMatch 填入。',
+   '[注意] 框架领域（lab:topic/*、lab:area/*）为作者草稿，并非官方分类体系。'].join('\n');
 }
 function buildPackage(scope){
   var KG=J('kg-raw'),REF=J('refs-csl'),META=J('page-meta'); var g=filterScope(KG,scope);
@@ -1183,14 +1184,14 @@ function mountIndex(root){
   var claims=KG.nodes.filter(function(n){return n.type==='Claim';}), csrc=claims.filter(function(n){return (n.source||[]).length;}).length;
   root.innerHTML='<div class="stats"><div><b>'+KG.nodes.length+'</b><span>Item (node)</span></div><div><b>'+KG.edges.length+'</b><span>Relation</span></div>'+
     '<div><b>'+(count.Concept||0)+(count.Method||0)+'</b><span>Concept·method</span></div><div><b>'+(count.BioAnalogue||0)+'</b><span>Biological counterpart</span></div>'+
-    '<div><b>'+csrc+'/'+claims.length+'</b><span>Sourced claim</span></div><div><b>'+topics+'</b><span>Skeleton topic link</span></div></div>'+
+    '<div><b>'+csrc+'/'+claims.length+'</b><span>Sourced claim</span></div><div><b>'+topics+'</b><span>框架主题连接</span></div></div>'+
     '<div class="tools"><input type="search" placeholder="搜索——权重、overfitting、凯尼恩、气味记忆笔记…" aria-label="知识索引搜索"></div>'+
     '<div class="tools chips" role="group" aria-label="类型"></div>'+
     '<div class="grid2"><div class="list" role="listbox" aria-label="搜索结果"></div>'+
     '<div><div class="gbox"><canvas aria-label="所选项目及其邻接关系图"></canvas></div><div class="legend"></div>'+
-    '<p class="note gnote">Pick an item and only it and its directly linked neighbors are shown. You can also click a dot on the graph.</p></div></div>'+
-    '<h3>Concept path — the chain of what to know first and limits</h3><div class="path ladder"></div>'+
-    '<h3>Open questions · To verify</h3><ul class="todo qs"></ul>';
+    '<p class="note gnote">选择一项后，仅显示与其直接相连的邻居项。也可以点击图中的点。</p></div></div>'+
+    '<h3>概念梳理路径 — 需先了解的内容与局限的链条</h3><div class="path ladder"></div>'+
+    '<h3>开放问题 · 待核实</h3><ul class="todo qs"></ul>';
   // 항목 수 계산 오류 방지: 개념+방법 합
   root.querySelector('.stats div:nth-child(3) b').textContent=(count.Concept||0)+(count.Method||0);
   var inp=root.querySelector('input'), chips=root.querySelector('.chips'), list=root.querySelector('.list'), cv=root.querySelector('canvas');
@@ -1199,7 +1200,7 @@ function mountIndex(root){
     b.onclick=function(){on[t]=!on[t]; b.setAttribute('aria-pressed',on[t]); b.style.background=on[t]?tc(t):''; b.style.borderColor=on[t]?tc(t):''; render();};
     chips.appendChild(b);});
   var lg=root.querySelector('.legend'); types.forEach(function(t){lg.insertAdjacentHTML('beforeend','<span><i style="background:'+tc(t)+'"></i>'+tl(t)+'</span>');});
-  lg.insertAdjacentHTML('beforeend','<span>── arrow: relation direction</span>');
+  lg.insertAdjacentHTML('beforeend','<span>── 箭头：关系方向</span>');
   inp.addEventListener('input',function(){q=inp.value.trim().toLowerCase(); render();});
   function hay(n){return [n.id,n.label&&n.label.ko,n.label&&n.label.en,n.definition&&n.definition.ko,n.altLabel&&[].concat(n.altLabel.ko||[]).join(' ')].join(' ').toLowerCase();}
   function relHtml(n){
@@ -1209,13 +1210,13 @@ function mountIndex(root){
     return h.join('');}
   function render(){
     var arr=KG.nodes.filter(function(n){return on[n.type]&&(!q||hay(n).indexOf(q)>=0);});
-    list.innerHTML=arr.length?'':'<div class="it">No matching item. Check whether a type chip is turned off.</div>';
+    list.innerHTML=arr.length?'':'<div class="it">找不到该项。请看看类别标签是否被关闭。</div>';
     arr.forEach(function(n){var d=el('div','it'+(sel===n.id?' sel':'')); d.setAttribute('role','option'); d.dataset.id=n.id;
       var alt=n.altLabel&&n.altLabel.ko?' · '+[].concat(n.altLabel.ko).join(', '):'';
       var src=(n.source||[]).length?' · Source '+n.source.length:'';
       d.innerHTML='<div class="h"><span class="ty" style="background:'+tc(n.type)+'">'+tl(n.type)+'</span><span class="nm">'+esc(lab(n))+'</span><span class="en">'+esc((n.label&&n.label.en)||'')+esc(alt)+'</span></div>'+
         (n.definition?'<p class="df">'+esc(n.definition.ko)+'</p>':'')+
-        '<div class="more">'+(n.anchor?'<a href="'+n.anchor+'">Go to explanation →</a>':'')+' <span>'+esc(src)+(n.confidence&&n.confidence!=='high'?' · Confidence '+n.confidence:'')+'</span><div style="margin-top:6px">'+relHtml(n)+'</div></div>';
+        '<div class="more">'+(n.anchor?'<a href="'+n.anchor+'">查看说明 →</a>':'')+' <span>'+esc(src)+(n.confidence&&n.confidence!=='high'?' · Confidence '+n.confidence:'')+'</span><div style="margin-top:6px">'+relHtml(n)+'</div></div>';
       d.onclick=function(ev){var g=ev.target.closest('.rel'); if(g){ if(g.dataset.go)pick(g.dataset.go,true); ev.stopPropagation(); return;}
         if(ev.target.tagName==='A')return; pick(n.id);};
       list.appendChild(d);});
@@ -1264,7 +1265,7 @@ function mountIndex(root){
       if(p.id===sel){c.strokeStyle='#eceaf3';c.lineWidth=2;c.stroke();c.lineWidth=1;}
       var t=lab(n); if(t.length>14)t=t.slice(0,13)+'…'; c.fillStyle=p.id===sel?'#fff':'#d7d4e6'; c.fillText(t,p.X,p.Y-R-5);});
     c.fillStyle='rgba(241,182,70,.9)'; c.font='11px '+getComputedStyle(document.body).fontFamily; c.textAlign='left';
-    c.fillText(sel?'Neighbors '+(G.pts.length-1)+'个':'Overview — well-connected items '+G.pts.length+'个',10,18);
+    c.fillText(sel?'Neighbors '+(G.pts.length-1)+'个':'概览 — 连接较多的项目 '+G.pts.length+'个',10,18);
   }
   cv.addEventListener('click',function(ev){var r=cv.getBoundingClientRect(),x=ev.clientX-r.left,y=ev.clientY-r.top,best=null,bd=400;
     G.pts.forEach(function(p){var d=(p.X-x)*(p.X-x)+(p.Y-y)*(p.Y-y); if(d<bd){bd=d;best=p;}}); if(best)pick(best.id,true);});
@@ -1276,12 +1277,12 @@ function mountIndex(root){
   var html=[]; for(var cur=start;cur&&!seen[cur];cur=nexts[cur]){ seen[cur]=1;
     html.push('<span class="s" data-go="'+cur+'" style="border-color:'+tc('Method')+'">'+esc(lab(N[cur]))+'</span>');
     var lim=OUT[cur].filter(function(e){return e.p==='lab:hasLimitation';})[0];
-    if(lim)html.push('<span class="a">→ Limit</span><span class="s lim" data-go="'+lim.o+'">'+esc(lab(N[lim.o]))+'</span>');
+    if(lim)html.push('<span class="a">→ 局限</span><span class="s lim" data-go="'+lim.o+'">'+esc(lab(N[lim.o]))+'</span>');
     if(nexts[cur])html.push('<span class="a">→ Solved</span>');}
-  lad.innerHTML=html.length?html.join(''):'<span class="note">This page has no concept chain.</span>';
+  lad.innerHTML=html.length?html.join(''):'<span class="note">本页没有概念梳理链条。</span>';
   lad.addEventListener('click',function(ev){var s=ev.target.closest('[data-go]'); if(s)pick(s.dataset.go,true);});
   var qs=root.querySelector('.qs'); KG.nodes.filter(function(n){return n.type==='Question';}).forEach(function(n){
-    var li=el('li',null,'<b>'+esc(lab(n))+'</b>'+(n.definition?' — '+esc(n.definition.ko):'')+(n.confidence==='low'?' <span class="badge no">To verify</span>':'')+(n.anchor?' <a href="'+n.anchor+'" style="color:var(--gfp,#13733a)">Body</a>':''));
+    var li=el('li',null,'<b>'+esc(lab(n))+'</b>'+(n.definition?' — '+esc(n.definition.ko):'')+(n.confidence==='low'?' <span class="badge no">To verify</span>':'')+(n.anchor?' <a href="'+n.anchor+'" style="color:var(--gfp,#13733a)">正文</a>':''));
     qs.appendChild(li);});
   render();
 }
@@ -1298,24 +1299,24 @@ function mountExport(root){
   var verifiedAll=function(r){var v=r.lab&&r.lab.verified; return v&&Object.keys(v).every(function(k){return v[k];});};
   var vb=REF.filter(verifiedAll).length;
   var claims=KG.nodes.filter(function(n){return n.type==='Claim';});
-  var todo=[]; REF.forEach(function(r){var v=r.lab&&r.lab.verified||{}; Object.keys(v).forEach(function(k){if(!v[k])todo.push(r.id+' — '+k+' not confirmed (left blank)');});});
-  todo.push('Claims '+claims.length+' original locations (page·figure number) — the loc entry in provenance.csv is empty');
-  todo.push('Page author name, license, public address — left blank in page_meta.json');
+  var todo=[]; REF.forEach(function(r){var v=r.lab&&r.lab.verified||{}; Object.keys(v).forEach(function(k){if(!v[k])todo.push(r.id+' — '+k+' 未确认（已留空）');});});
+  todo.push('Claims '+claims.length+'处原文位置（页码·图号）— provenance.csv 的 loc 项为空');
+  todo.push('页面作者姓名、许可证、公开地址 — 在 page_meta.json 中留空');
   var sup={}; KG.edges.forEach(function(e){ if(e.p==='lab:assertedIn'){var k=e.o.replace('lab:work/',''); (sup[k]=sup[k]||[]).push(e.s);} });
   KG.nodes.forEach(function(n){(n.source||[]).forEach(function(s){(sup[s.ref]=sup[s.ref]||[]); if(sup[s.ref].indexOf(n.id)<0)sup[s.ref].push(n.id);});});
   var N={}; KG.nodes.forEach(function(n){N[n.id]=n;});
   var asrc=asstSrc();
-  root.innerHTML='<div class="say" data-who="asst"><img data-who="asst" data-mood="e13" alt="" aria-hidden="true"'+(asrc?' src="'+asrc+'"':'')+'><div><b class="name">Assistant (Haru)</b><p>I did not put claims without sources into the bundle. The items for a person to check are '+todo.length+' listed below.</p></div></div>'+
+  root.innerHTML='<div class="say" data-who="asst"><img data-who="asst" data-mood="e13" alt="" aria-hidden="true"'+(asrc?' src="'+asrc+'"':'')+'><div><b class="name">助手（Haru）</b><p>没有出处的主张未放入文献包。需要人工确认的项目有 '+todo.length+' listed below.</p></div></div>'+
     '<div class="stats"><div><b>'+KG.nodes.length+'</b><span>Node</span></div><div><b>'+KG.edges.length+'</b><span>Relation</span></div><div><b>'+REF.length+'</b><span>Reference</span></div>'+
-    '<div><b>'+Math.round(100*vb/Math.max(1,REF.length))+'%</b><span>References with full bibliographic confirmation</span></div>'+
+    '<div><b>'+Math.round(100*vb/Math.max(1,REF.length))+'%</b><span>书目全部确认的文献</span></div>'+
     '<div><b>'+Math.round(100*claims.filter(function(n){return (n.source||[]).length;}).length/Math.max(1,claims.length))+'%</b><span>Sourced claims</span></div></div>'+
-    '<h3>Cite this page</h3><div class="tools"><button class="tchip cf" data-f="text" aria-pressed="true" style="background:var(--gfp,#13733a);border-color:var(--gfp,#13733a);color:var(--bg,#ffffff)">Plain text</button><button class="tchip cf" data-f="bib" aria-pressed="false">BibTeX</button><button class="tchip cf" data-f="ris" aria-pressed="false">RIS</button><button class="bt cp" type="button">Copy</button></div><pre class="cite pc"></pre>'+
-    '<h3>References — verification badges and the concepts they support</h3><div class="refs list"></div>'+
+    '<h3>引用本页</h3><div class="tools"><button class="tchip cf" data-f="text" aria-pressed="true" style="background:var(--gfp,#13733a);border-color:var(--gfp,#13733a);color:var(--bg,#ffffff)">普通文本</button><button class="tchip cf" data-f="bib" aria-pressed="false">BibTeX</button><button class="tchip cf" data-f="ris" aria-pressed="false">RIS</button><button class="bt cp" type="button">复制</button></div><pre class="cite pc"></pre>'+
+    '<h3>参考文献 — 确认标记与所支持的概念</h3><div class="refs list"></div>'+
     '<h3>选择范围与格式</h3><div class="tools sc" role="group" aria-label="范围"></div><div class="tools"><button class="bt primary zip" type="button">下载打包 ZIP</button><span class="note zc"></span></div>'+
-    '<div class="files"></div><p class="note">When downloading individual files on the claude.ai screen, .bib·.ris·.ttl·.jsonld get a .txt appended to the name (delete only the trailing .txt to restore the original format). Files inside the ZIP keep their original names.</p>'+
-    (META.seeAlso?'<p class="note">To merge bundles from several pages and compare them against the area map → <a style="color:var(--gfp,#13733a)" href="'+esc(META.seeAlso)+'"'+(/^https?:/.test(META.seeAlso)?' target="_blank" rel="noopener"':'')+'>Merge area maps (KG_00)</a></p>':'')+
-    '<h3>Items for a person to check</h3><ul class="todo">'+todo.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
-    '<p class="note">Bundle version 1.0 · created '+esc(META.date)+' · registry '+esc(META.registry||'KG_00_registry (prototype)')+' · lab: prefix '+NS+' (provisional) · skeleton topics (lab:topic/*) are the author\'s draft</p>';
+    '<div class="files"></div><p class="note">在 claude.ai 界面单独下载文件时，.bib·.ris·.ttl·.jsonld 文件名末尾会加上 .txt（去掉末尾的 .txt 即为原格式）。ZIP 内的文件保持原名。</p>'+
+    (META.seeAlso?'<p class="note">要将多个页面的文献包合并并与领域地图对照，请前往 <a style="color:var(--gfp,#13733a)" href="'+esc(META.seeAlso)+'"'+(/^https?:/.test(META.seeAlso)?' target="_blank" rel="noopener"':'')+'>合并领域地图 (KG_00)</a></p>':'')+
+    '<h3>需要人工确认的项目</h3><ul class="todo">'+todo.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
+    '<p class="note">文献包版本 1.0 · 生成日期 '+esc(META.date)+' · registry '+esc(META.registry||'KG_00_registry（原型）')+' · lab: prefix '+NS+'（临时） · 框架主题（lab:topic/*）为作者草稿</p>';
   var fmt='text', pc=root.querySelector('.pc');
   function cite(){pc.textContent=fmt==='bib'?pageBib(META):fmt==='ris'?pageRis(META):pageText(META);}
   [].forEach.call(root.querySelectorAll('.cf'),function(b){b.onclick=function(){fmt=b.dataset.f; [].forEach.call(root.querySelectorAll('.cf'),function(x){var o=x===b; x.setAttribute('aria-pressed',o); x.style.background=o?'var(--gfp,#13733a)':''; x.style.borderColor=o?'var(--gfp,#13733a)':'';}); cite();};});
